@@ -10,6 +10,8 @@ The intended pipeline is EM320-TH → LoRaWAN → UG65 network server → MQTT �
 
 ## Files
 
+- [Capstone proposal](CAPSTONE_PROPOSAL.md): research questions, objectives and evaluation plan.
+- [Capstone presentation](Capstone_Proposal_Profood_Redesigned.pptx): slides, hardware photographs and simulated Grafana screenshots.
 - `milesight_simulator.py`: generates simulated readings for 15 sensors.
 - `build_config.py`: generates Telegraf, Grafana dashboard and alert configuration.
 - `simulator.py`: Modbus test simulator and shared channel definitions.
