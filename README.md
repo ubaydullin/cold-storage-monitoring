@@ -10,7 +10,8 @@ The intended pipeline is EM320-TH → LoRaWAN → UG65 network server → MQTT �
 
 ## Files
 
-- [Capstone proposal (IEEE-style Word document)](Capstone_Proposal_IEEE.docx): research questions, objectives and evaluation plan. Its formatting has not been verified against a university template.
+- [Final capstone proposal (PDF)](Capstone_Proposal_IEEE_Final.pdf): version for submission.
+- [Final capstone proposal (Word)](Capstone_Proposal_IEEE_Final.docx): editable version.
 - [Capstone proposal (Markdown)](CAPSTONE_PROPOSAL.md): readable version of the proposal.
 - [AI and authorship declaration (unsigned draft)](SRC_Ethics_230557_230426.pdf): students must review and sign before submission.
 - [Capstone presentation](Capstone_Proposal_Profood_Redesigned.pptx): slides, hardware photographs and simulated Grafana screenshots.
